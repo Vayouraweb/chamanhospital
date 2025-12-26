@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chamanhospital/static/css/main.e4e8a379.css",
+    "main.js": "/chamanhospital/static/js/main.0ba9928a.js",
+    "index.html": "/chamanhospital/index.html",
+    "main.e4e8a379.css.map": "/chamanhospital/static/css/main.e4e8a379.css.map",
+    "main.0ba9928a.js.map": "/chamanhospital/static/js/main.0ba9928a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e4e8a379.css",
+    "static/js/main.0ba9928a.js"
+  ]
+}
