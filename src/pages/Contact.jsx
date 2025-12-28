@@ -226,7 +226,7 @@ const Contact = () => {
               <Card className="border-2 border-teal-100 shadow-xl overflow-hidden">
                 <div className="h-80 bg-gray-200 relative">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54894.09436302081!2d74.31891057832031!3d31.520366900000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919045d68c4c1a9%3A0x64a38c7e1e6f0e7f!2sChaman%20Hospital!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"
+                    src="google.com/maps?gs_lcrp=EgZjaHJvbWUqBwgCEAAYgAQyBwgAEAAYgAQyEAgBEC4YrwEYxwEYgAQYjgUyBwgCEAAYgAQyDQgDEC4YrwEYxwEYgAQyBggEEEUYOTIGCAUQRRg8MgYIBhBFGDwyBggHEEUYPdIBCDYyMjJqMGo0qAIAsAIA&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KaPs1Eb01w85MWNY0PdNngmw&daddr=Chaman+hospital,+Seal+RdBahadurgarh,+Bahadurgarh,+Patiala,+Punjab+147021"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
